@@ -2,6 +2,7 @@
   "name": "dsh-inventor-mcp",
   "version": "1.2.0",
   "type": "module",
+  "main": "index.js",
   "description": "Connect Autodesk Inventor to DSH agents through inventor-mcp-server: 66 MCP tools for parametric part modeling, sketch constraints, drawings and STEP export.",
   "keywords": [
     "dsh",
@@ -31,6 +32,7 @@
     "./icon": "./icon.svg"
   },
   "files": [
+    "index.js",
     "cordis.patch.yml",
     "run_inventor_mcp.py",
     "install.ps1",
